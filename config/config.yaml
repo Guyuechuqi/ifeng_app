@@ -1,0 +1,20 @@
+common:
+  timeout: 3
+
+ifeng_cap:
+#  platformName: Android
+  platformVersion: "11.0"
+  deviceName: 453e825e
+  appPackage: com.ifeng.news2
+  appActivity: .activity.SplashActivity
+#  automationName: UiAutomator2
+#  noReset: True
+
+setting_cap:
+#  platformName: Android
+  platformVersion: "11.0"
+  deviceName: 192.168.0.33:5555
+  appPackage: com.android.settings
+  appActivity: com.android.settings.Settings
+#  automationName: UiAutomator2
+#  noReset: True

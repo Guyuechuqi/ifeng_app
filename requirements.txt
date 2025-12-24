@@ -1,0 +1,5 @@
+pytest~=9.0.2
+appium-python-client
+pyyaml
+selenium
+pytest_xlsx

@@ -1,0 +1,37 @@
+INFO     pytest_result_log:plugin.py:122 --------------Start: data/test_login.xlsx::ifeng登录模块-正向用例::用户成功登录---------------
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 2, 'Description': '同意个人信息', 'Action': 'click', 'Locate_Type': 'id', 'Locate_Value': 'com.ifeng.news2:id/tv_privacy_agree', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：id --> com.ifeng.news2:id/tv_privacy_agree
+INFO     root:keywords.py:55 点击元素: com.ifeng.news2:id/tv_privacy_agree
+INFO     root:conftest.py:17 正在执行步骤: forced_wait | 数据: {'Step': 3, 'Description': '强制等待', 'Action': 'forced_wait', 'Locate_Type': None, 'Locate_Value': None, 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:113 强制等待 3 秒
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 4, 'Description': '拒绝推送', 'Action': 'click', 'Locate_Type': 'id', 'Locate_Value': 'com.ifeng.news2:id/ifeng_dialog_click_cancel', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：id --> com.ifeng.news2:id/ifeng_dialog_click_cancel
+INFO     root:keywords.py:55 点击元素: com.ifeng.news2:id/ifeng_dialog_click_cancel
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 5, 'Description': '点击导航栏-未登录', 'Action': 'click', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/tab_menu_iv").instance(4)', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/tab_menu_iv").instance(4)
+INFO     root:keywords.py:55 点击元素: new UiSelector().resourceId("com.ifeng.news2:id/tab_menu_iv").instance(4)
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 6, 'Description': '点击切换到登陆界面', 'Action': 'click', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/txt_login_btn")', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/txt_login_btn")
+INFO     root:keywords.py:55 点击元素: new UiSelector().resourceId("com.ifeng.news2:id/txt_login_btn")
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 7, 'Description': '切换到账号密码登录界面', 'Action': 'click', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/account_pw_login")', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/account_pw_login")
+INFO     root:keywords.py:55 点击元素: new UiSelector().resourceId("com.ifeng.news2:id/account_pw_login")
+INFO     root:conftest.py:17 正在执行步骤: input_text | 数据: {'Step': 8, 'Description': '输入手机号', 'Action': 'input_text', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/ul_input_user_account")', 'Arg1': 18968206234, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/ul_input_user_account")
+INFO     root:keywords.py:69 输入文本: 18968206234 到 new UiSelector().resourceId("com.ifeng.news2:id/ul_input_user_account")
+INFO     root:conftest.py:17 正在执行步骤: input_text | 数据: {'Step': 9, 'Description': '输入密码', 'Action': 'input_text', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/ul_input_user_password")', 'Arg1': 'cjj2023@BYD', 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/ul_input_user_password")
+INFO     root:keywords.py:69 输入文本: cjj2023@BYD 到 new UiSelector().resourceId("com.ifeng.news2:id/ul_input_user_password")
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 10, 'Description': '同意用户协议', 'Action': 'click', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/cb_login_default")', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/cb_login_default")
+INFO     root:keywords.py:55 点击元素: new UiSelector().resourceId("com.ifeng.news2:id/cb_login_default")
+INFO     root:conftest.py:17 正在执行步骤: click | 数据: {'Step': 11, 'Description': '点击登录按钮', 'Action': 'click', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/ul_button_login")', 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/ul_button_login")
+INFO     root:keywords.py:55 点击元素: new UiSelector().resourceId("com.ifeng.news2:id/ul_button_login")
+INFO     root:conftest.py:17 正在执行步骤: forced_wait | 数据: {'Step': 12, 'Description': '强制等待', 'Action': 'forced_wait', 'Locate_Type': None, 'Locate_Value': None, 'Arg1': None, 'Arg2': None}
+INFO     root:keywords.py:113 强制等待 3 秒
+INFO     root:conftest.py:17 正在执行步骤: assert_element_contains | 数据: {'Step': 13, 'Description': '断言包含用户名', 'Action': 'assert_element_contains', 'Locate_Type': 'android_uiautomator', 'Locate_Value': 'new UiSelector().resourceId("com.ifeng.news2:id/user_nick_name")', 'Arg1': '凤凰网友XMfNdok', 'Arg2': None}
+INFO     root:keywords.py:41 正在定位元素：android_uiautomator --> new UiSelector().resourceId("com.ifeng.news2:id/user_nick_name")
+INFO     root:keywords.py:104 断言成功: '凤凰网友XMfNdok' 包含 '凤凰网友XMfNdok'
+INFO     root:conftest.py:17 正在执行步骤: close | 数据: {'Step': 14, 'Description': '关闭app', 'Action': 'close', 'Locate_Type': None, 'Locate_Value': None, 'Arg1': None, 'Arg2': None}
+INFO     pytest_result_log:plugin.py:128 ---------------End: data/test_login.xlsx::ifeng登录模块-正向用例::用户成功登录----------------
